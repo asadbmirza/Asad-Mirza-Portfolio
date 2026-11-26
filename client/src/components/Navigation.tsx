@@ -58,6 +58,14 @@ export default function Navigation() {
             </a>
           ))}
           <a
+            className="nav-link"
+            href={profile.links.guide}
+            target="_blank"
+            rel="noreferrer"
+          >
+            Internship Guide
+          </a>
+          <a
             className="nav-resume"
             href={profile.links.resume}
             target="_blank"
@@ -94,6 +102,14 @@ export default function Navigation() {
               {label}
             </a>
           ))}
+          <a
+            href={profile.links.guide}
+            target="_blank"
+            rel="noreferrer"
+            tabIndex={mobileOpen ? 0 : -1}
+          >
+            Internship Guide
+          </a>
           <a
             href={profile.links.resume}
             target="_blank"

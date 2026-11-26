@@ -49,6 +49,14 @@ export default function Hero() {
             >
               Resume
             </a>
+            <a
+              className="button button-secondary"
+              href={profile.links.guide}
+              target="_blank"
+              rel="noreferrer"
+            >
+              SWE Internship Guide
+            </a>
           </motion.div>
         </div>
 
