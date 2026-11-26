@@ -17,8 +17,13 @@
       "Computer Science Student",
       "Problem Solver"
     ],
-    "heroCallout": "Former Amazon SDE Intern",
-    "heroSummary": "Software engineer building full-stack systems, analytics workflows, and reliable developer tooling with strong product impact.",
+    "heroCallout": "Software Engineer",
+    "heroHighlights": [
+      { "label": "Incoming SWE Intern", "org": "Stripe", "period": "Winter 2027" },
+      { "label": "Previous SWE Intern", "org": "Amazon", "period": "Summer 2026" },
+      { "label": "Previous SWE Intern", "org": "StackAdapt ×2", "period": "Winter + Fall 2025" },
+      { "label": "Graduating", "org": "University of Toronto", "period": "June 2028" }
+    ],
     "heroDescription": "Former Amazon Software Development Engineer Intern, where I built an LLM agent that streamlined Amazon Books navigation updates. Computer Science student and Teaching Assistant at the University of Toronto with a passion for systems and full-stack development."
   },
   "navigation": {
@@ -50,9 +55,14 @@
     ],
     "currentRoleTitle": "Most Recent Role",
     "currentRoleValue": "Software Development Engineer Intern at Amazon",
+    "upcomingRolesTitle": "What's Next",
+    "upcomingRoles": [
+      "Incoming SWE Intern, Stripe (Winter 2027)",
+      "SWE Intern, Google (Summer 2027, team matching)"
+    ],
     "educationStatusTitle": "Education",
     "educationStatusValue": "Computer Science (BSc) at University of Toronto",
-    "educationStatusMeta": "3.67 cGPA | Dean's List | President's Scholarship",
+    "educationStatusMeta": "3.69 cGPA | Dean's List | President's Scholarship | Graduating June 2028",
     "focusAreasTitle": "Focus Areas",
     "focusAreas": [
       "Full-Stack Development",
@@ -70,12 +80,24 @@
     "title": "Experience",
     "items": [
       {
+        "id": "stripe",
+        "role": "Incoming Software Engineer Intern",
+        "company": "Stripe",
+        "team": "",
+        "location": "Remote",
+        "period": "Winter 2027 (Jan 2027 - Apr 2027)",
+        "bullets": [
+          "Incoming Software Engineer Intern joining Stripe for the Winter 2027 term."
+        ],
+        "technologies": ["Software Engineering"]
+      },
+      {
         "id": "amazon",
         "role": "Software Development Engineer Intern",
         "company": "Amazon",
         "team": "",
         "location": "Toronto, ON",
-        "period": "June 2026 - August 2026",
+        "period": "Summer 2026 (June 2026 - August 2026)",
         "bullets": [
           "Architected and developed an LLM agent automating navigation configuration updates for Amazon Books, cutting end-to-end update time by 1+ hour per change and saving 60+ developer-hours per month (estimated 0.25-0.5 headcount).",
           "Designed a self-serve chat service on AWS using Fargate, Bedrock, and DynamoDB; a compute cost analysis across EC2, Fargate, and Lambda identified a per-session design roughly 78x cheaper than always-on hosting.",
@@ -269,9 +291,9 @@
   "education": {
     "title": "Education",
     "degree": "Computer Science (BSc)",
-    "period": "2023 - 2028",
+    "period": "September 2023 - June 2028 (Expected)",
     "university": "University of Toronto, Toronto, ON",
-    "gpa": "3.67 cGPA",
+    "gpa": "3.69 cGPA",
     "awards": [
       "Dean's List",
       "President's Scholarship Award ($7,500)"

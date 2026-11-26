@@ -27,9 +27,16 @@ export default function Hero() {
           <motion.h1 id="hero-title" {...enter(0.14)}>
             {profile.name}
           </motion.h1>
-          <motion.p className="hero-summary" {...enter(0.22)}>
-            {profile.heroSummary}
-          </motion.p>
+          <motion.ul className="hero-highlights" {...enter(0.22)}>
+            {profile.heroHighlights.map((item) => (
+              <li key={`${item.label}-${item.org}`}>
+                <span className="hero-highlight-role">
+                  {item.label} <strong>{item.org}</strong>
+                </span>
+                <span className="hero-highlight-period">{item.period}</span>
+              </li>
+            ))}
+          </motion.ul>
           <motion.div className="hero-actions" {...enter(0.3)}>
             <a className="button button-primary" href="#experience">
               View Work
@@ -53,7 +60,7 @@ export default function Hero() {
         >
           <img
             src={heroArtwork}
-            alt="Abstract graphite architectural sculpture with a signal-green plane"
+            alt="Abstract graphite architectural sculpture with a purple plane"
             width="1448"
             height="1086"
             decoding="async"

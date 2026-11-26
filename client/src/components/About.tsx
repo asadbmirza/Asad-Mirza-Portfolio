@@ -36,6 +36,12 @@ export default function About() {
               <p>{about.currentRoleValue}</p>
             </div>
             <div className="fact-block">
+              <h3>{about.upcomingRolesTitle}</h3>
+              {about.upcomingRoles.map((role) => (
+                <p key={role}>{role}</p>
+              ))}
+            </div>
+            <div className="fact-block">
               <h3>{about.educationStatusTitle}</h3>
               <p>{about.educationStatusValue}</p>
               <span>{about.educationStatusMeta}</span>
